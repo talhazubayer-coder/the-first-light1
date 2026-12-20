@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050918">
+  <title>The First Light</title>
+  <meta name="description" content="A cinematic sunrise over a mountain lake: deep night, dawn, golden light, and back again.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23101638'/%3E%3Ccircle cx='16' cy='19' r='8' fill='%23ffb35c'/%3E%3Crect y='20' width='32' height='12' fill='%23070b24'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene" role="img" aria-label="Animated sunrise over a mountain lake"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <h1 class="title" id="title">The First Light</h1>
+    <button class="replay" id="replay" type="button" aria-label="Replay the sunrise">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v5h-5"/></svg>
+    </button>
+  </main>
+  <noscript><p style="color:#fbeed6;font-family:serif;text-align:center;padding:40vh 1rem 0">The First Light needs JavaScript to paint the sky.</p></noscript>
+  <script src="script.js" defer></script>
+</body>
+</html>
